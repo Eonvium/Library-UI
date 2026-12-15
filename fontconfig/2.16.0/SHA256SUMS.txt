@@ -1,0 +1,7 @@
+7184e369fe5a4f89bee439c20a7cb4c316f9ce9b75c08749dc90f2baaa868a5d  ./ADMISSION-CANDIDATE.tsv
+1cd972a86bba96a6e9f7127d778586f02016334f82d420428b0389396cbf71a6  ./PROVENANCE.txt
+915ba40dacc17c911eb3baca9592cd21f3406ac75f1a56325f3e22cfa85e1d8e  ./STATUS.txt
+6a33dc555cc9ba8b10caf7695878ef134eeb36d0af366041f639b1da9b6ed220  ./source/fontconfig-2.16.0.tar.xz
+835364716c374f1d6d188890afbc0c637783de5d965c41acb96e84e0bab51513  ./source/fontconfig-2.16.0.tar.xz.contents.txt
+2f1a770840a633e21e57c72122688706598103888e342757b7cde22eef1aa6f5  ./source/fontconfig-2.16.0.tar.xz.effective-url.txt
+a7d7c78e46733631a131db272ed0851d0a4f6644a3b27a1d839e0e66f8c78f03  ./source/fontconfig-2.16.0.tar.xz.license-paths.txt
