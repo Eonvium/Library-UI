@@ -1,0 +1,3 @@
+SOURCE ACQUIRED FOR STATIC REVIEW ONLY.
+No approval, build, test, ABI or dependency closure claim.
+All upstream notices remain in the original source/archives. Review rights before public mirror upload.

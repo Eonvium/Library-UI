@@ -1,0 +1,5 @@
+pango-1.56.4/.gitlab-ci/README.md
+pango-1.56.4/COPYING
+pango-1.56.4/README.md
+pango-1.56.4/README.win32.md
+pango-1.56.4/tests/fonts/README
