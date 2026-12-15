@@ -1,0 +1,12 @@
+DevStd=DEVSTD-LOCAL-20261215-06
+Repository=Eonvium/Library-UI
+Library=HarfBuzz
+Version=11.4.1
+Upstream=https://github.com/harfbuzz/harfbuzz.git
+ReleaseRef=11.4.1
+ExpectedIdentity=-
+RetrievedUTC=2026-12-15T11:16:56Z
+SourceModifications=none intended
+Admission=NOT_APPROVED
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+ResolvedCommit=6b285e6e94f0af10c6aa6d31325fd6746aeb2dfe

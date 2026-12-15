@@ -1,0 +1,1 @@
+./gdk/win32/cursor.bdf

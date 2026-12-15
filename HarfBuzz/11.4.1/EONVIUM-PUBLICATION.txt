@@ -1,0 +1,8 @@
+Standard=DEVSTD-LOCAL-20261215-08
+Scope=EONVIUM_COMMON
+OwnerApproval=OWNER_APPROVED 2026-12-15
+UpstreamIdentity=6b285e6e94f0af10c6aa6d31325fd6746aeb2dfe
+OriginalReviewPackageSHA256=5dd239455ca674f6e5800ec8efff634ee48c40c183445c293d39f29ad9328b2a
+OriginalReviewPackage=Library-UI/HarfBuzz-11.4.1-source-review.tar.gz
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+OwnerEvaluation=NOT_REPORTED

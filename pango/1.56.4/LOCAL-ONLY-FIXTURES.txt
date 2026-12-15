@@ -1,0 +1,11 @@
+./tests/fonts/Cantarell-VF.otf
+./tests/fonts/DejaVuSans-Bold.ttf
+./tests/fonts/DejaVuSans.ttf
+./tests/fonts/DejaVuSansMono.ttf
+./tests/fonts/amiri-06dd.ttf
+./tests/fonts/boxes.ttf
+./tests/fonts/droid-sans-subset.ttf
+./tests/fonts/emoji-subset.ttf
+./tests/fonts/fa-regular-f2db.ttf
+./tests/fonts/fa-solid-f2db.ttf
+./tests/fonts/noto-sans-cjk.ttf

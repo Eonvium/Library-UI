@@ -1,0 +1,8 @@
+Standard=DEVSTD-LOCAL-20261215-08
+Scope=EONVIUM_COMMON
+OwnerApproval=OWNER_APPROVED 2026-12-15
+UpstreamIdentity=68162babff4f39c4e2dc164a5e825af93bda9983
+OriginalReviewPackageSHA256=620e2f277bc1743422654b5658467d06838edac92a081678017ae58ee7c0f4f8
+OriginalReviewPackage=Library-UI/FriBidi-1.0.16-source-review.tar.gz
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+OwnerEvaluation=NOT_REPORTED
