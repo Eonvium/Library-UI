@@ -1,0 +1,6 @@
+./AUTHORS
+./COPYING
+./src/ms-use/COPYING
+./test/COPYING
+./test/shape/data/aots/COPYING
+./test/shape/data/text-rendering-tests/COPYING
