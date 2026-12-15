@@ -1,0 +1,5 @@
+gtksourceview-4.8.4/AUTHORS
+gtksourceview-4.8.4/COPYING
+gtksourceview-4.8.4/README.md
+gtksourceview-4.8.4/README.win32
+gtksourceview-4.8.4/tests/syntax-highlighting/README

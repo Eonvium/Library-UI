@@ -1,0 +1,7 @@
+93c1109c5fbab1ceec7b3167b5ed8cede6e7aad7559161b61126a13b264446ad  ./ADMISSION-CANDIDATE.tsv
+47bbe307bf8cc459167658f270eed87ee85ca6f995992cc4bb01cd82eb10d482  ./PROVENANCE.txt
+915ba40dacc17c911eb3baca9592cd21f3406ac75f1a56325f3e22cfa85e1d8e  ./STATUS.txt
+7ec9d18fb283d1f84a3a3eff3b7a72b09a10c9c006597b3fbabbb5958420a87d  ./source/gtksourceview-4.8.4.tar.xz
+66c7ffe2dd8486d705d77e53d6ea87e69e72a3e0ea79427864d1829ae9c53757  ./source/gtksourceview-4.8.4.tar.xz.contents.txt
+33c008c7825b62f22d0d119752eb15c13eabfa70a56f02580f2f66859816ee8f  ./source/gtksourceview-4.8.4.tar.xz.effective-url.txt
+137c45a3f9d6f9f0f49d26561e6cf0a2ef9f5eb4b9ff9e45218c3936ceeefc7d  ./source/gtksourceview-4.8.4.tar.xz.license-paths.txt
