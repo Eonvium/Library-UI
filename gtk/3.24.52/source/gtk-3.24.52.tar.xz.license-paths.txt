@@ -1,0 +1,16 @@
+gtk-3.24.52/COPYING
+gtk-3.24.52/README.md
+gtk-3.24.52/README.win32.md
+gtk-3.24.52/docs/reference/gtk/images/README
+gtk-3.24.52/docs/tools/README.shooter
+gtk-3.24.52/examples/README
+gtk-3.24.52/examples/application1/README
+gtk-3.24.52/gdk/COPYING
+gtk-3.24.52/gtk/emoji/README.md
+gtk-3.24.52/gtk/glade/README.glade
+gtk-3.24.52/gtk/theme/Adwaita/README
+gtk-3.24.52/modules/input/README.multipress
+gtk-3.24.52/po/README.translators
+gtk-3.24.52/po-properties/README.translators
+gtk-3.24.52/testsuite/a11y/README
+gtk-3.24.52/testsuite/reftests/README
