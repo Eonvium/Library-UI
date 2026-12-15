@@ -1,0 +1,12 @@
+DevStd=DEVSTD-LOCAL-20261215-06
+Repository=Eonvium/Library-UI
+Library=FriBidi
+Version=1.0.16
+Upstream=https://github.com/fribidi/fribidi.git
+ReleaseRef=v1.0.16
+ExpectedIdentity=-
+RetrievedUTC=2026-12-15T11:17:09Z
+SourceModifications=none intended
+Admission=NOT_APPROVED
+DeveloperEvaluation=NOT_RUN_OWNER_POLICY
+ResolvedCommit=68162babff4f39c4e2dc164a5e825af93bda9983
